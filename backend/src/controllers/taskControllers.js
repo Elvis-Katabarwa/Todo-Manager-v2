@@ -1,3 +1,5 @@
+import prisma from "../../prisma/prismaClient.js";
+
 export const getAllTasks = async (req, res) => {
   const { id } = req.user;
 
