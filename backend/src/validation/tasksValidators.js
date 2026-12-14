@@ -29,5 +29,5 @@ export const updateTaskSchema = z.object({
     .max(100, "Description should not have more than 100 characters.")
     .optional(),
   is_Completed: z.boolean(),
-  status: z.enum[("TODO", "IN_PROGRESS", "DONE")],
+  status: z.enum(["TODO", "IN_PROGRESS", "DONE"]),
 });
