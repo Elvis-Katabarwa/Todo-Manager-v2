@@ -11,11 +11,11 @@ const PORT = process.env.PORT || 4000;
 app.use(
   cors({
     origin: "http://localhost:5173",
-    credentials: true,
   }),
 );
 
 app.use(cookieParser());
+app.use(express.json());
 
 app.get("/", (_req, res) => {
   res.send("Welcome on the app.");
@@ -25,5 +25,5 @@ app.use("/tasks", taskRoutes);
 app.use("/auth", authRoutes);
 
 app.listen(PORT, () => {
-  console.log(`Server is up amd running on Port: ${PORT}`);
+  console.log(`Server is up and running on Port: ${PORT}`);
 });

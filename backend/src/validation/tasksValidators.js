@@ -14,6 +14,7 @@ export const createTaskSchema = z.object({
   is_Completed: z.boolean().default(false),
   status: z.enum(["TODO", "IN_PROGRESS", "DONE"]).default("TODO"),
 });
+
 export const updateTaskSchema = z.object({
   title: z
     .string()
